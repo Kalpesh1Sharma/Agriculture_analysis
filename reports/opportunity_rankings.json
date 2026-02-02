@@ -1,0 +1,32 @@
+[
+    {
+        "commodity": "Rice",
+        "opportunity_score": 87.9,
+        "risk_level": "Low",
+        "recommendation_rank": 1
+    },
+    {
+        "commodity": "Tomato",
+        "opportunity_score": 82.39,
+        "risk_level": "High",
+        "recommendation_rank": 2
+    },
+    {
+        "commodity": "Onion",
+        "opportunity_score": 82.38,
+        "risk_level": "High",
+        "recommendation_rank": 3
+    },
+    {
+        "commodity": "Wheat",
+        "opportunity_score": 80.99,
+        "risk_level": "Medium",
+        "recommendation_rank": 4
+    },
+    {
+        "commodity": "Corn",
+        "opportunity_score": 64.83,
+        "risk_level": "Low",
+        "recommendation_rank": 5
+    }
+]

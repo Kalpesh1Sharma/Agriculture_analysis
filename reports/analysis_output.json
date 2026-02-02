@@ -1,0 +1,102 @@
+[
+    {
+        "commodity": "Wheat",
+        "current_price": 2522.15,
+        "7day_avg": 2189.56,
+        "trend": "Upward",
+        "volatility": "Medium (21.5%)",
+        "forecast_7day": [
+            3187.33,
+            3852.52,
+            4517.7,
+            5182.88,
+            5848.07,
+            6513.25,
+            7178.43
+        ],
+        "model_accuracy": {
+            "mape": 26.37,
+            "rmse": 665.18
+        }
+    },
+    {
+        "commodity": "Onion",
+        "current_price": 1352.26,
+        "7day_avg": 4158.45,
+        "trend": "Downward",
+        "volatility": "High (95.4%)",
+        "forecast_7day": [
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1
+        ],
+        "model_accuracy": {
+            "mape": 415.04,
+            "rmse": 5612.39
+        }
+    },
+    {
+        "commodity": "Tomato",
+        "current_price": 1758.56,
+        "7day_avg": 5391.16,
+        "trend": "Downward",
+        "volatility": "High (95.3%)",
+        "forecast_7day": [
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1
+        ],
+        "model_accuracy": {
+            "mape": 413.13,
+            "rmse": 7265.2
+        }
+    },
+    {
+        "commodity": "Rice",
+        "current_price": 3189.61,
+        "7day_avg": 3189.61,
+        "trend": "Stable",
+        "volatility": "Low (0.0%)",
+        "forecast_7day": [
+            3189.61,
+            3189.61,
+            3189.61,
+            3189.61,
+            3189.61,
+            3189.61,
+            3189.61
+        ],
+        "model_accuracy": {
+            "mape": 0.0,
+            "rmse": 0.0
+        }
+    },
+    {
+        "commodity": "Corn",
+        "current_price": 866.04,
+        "7day_avg": 866.04,
+        "trend": "Stable",
+        "volatility": "Low (0.0%)",
+        "forecast_7day": [
+            866.04,
+            866.04,
+            866.04,
+            866.04,
+            866.04,
+            866.04,
+            866.04
+        ],
+        "model_accuracy": {
+            "mape": 0.0,
+            "rmse": 0.0
+        }
+    }
+]

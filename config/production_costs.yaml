@@ -1,0 +1,20 @@
+wheat:
+  cycle_days: 120
+  yield_per_hectare: 40
+  costs: {seeds: 3000, fertilizers: 8000, labor: 12000}
+rice:
+  cycle_days: 150
+  yield_per_hectare: 45
+  costs: {seeds: 4000, fertilizers: 9000, labor: 15000}
+corn:
+  cycle_days: 110
+  yield_per_hectare: 50
+  costs: {seeds: 3500, fertilizers: 7500, labor: 10000}
+tomato:
+  cycle_days: 90
+  yield_per_hectare: 100
+  costs: {seeds: 15000, fertilizers: 20000, labor: 30000}
+onion:
+  cycle_days: 100
+  yield_per_hectare: 80
+  costs: {seeds: 10000, fertilizers: 12000, labor: 25000}

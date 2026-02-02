@@ -1,0 +1,37 @@
+[
+    {
+        "commodity": "Wheat",
+        "price": 5.52,
+        "unit": "$ / BU",
+        "date": "2025-01-01",
+        "source": "USDA NASS"
+    },
+    {
+        "commodity": "Rice",
+        "price": 15.8,
+        "unit": "$ / CWT",
+        "date": "2025-01-01",
+        "source": "USDA NASS"
+    },
+    {
+        "commodity": "Corn",
+        "price": 4.29,
+        "unit": "$ / BU",
+        "date": "2025-01-01",
+        "source": "USDA NASS"
+    },
+    {
+        "commodity": "Tomato",
+        "price": 44.7,
+        "unit": "$ / CWT",
+        "date": "2025-01-01",
+        "source": "USDA NASS"
+    },
+    {
+        "commodity": "Onion",
+        "price": 34.5,
+        "unit": "$ / CWT",
+        "date": "2025-01-01",
+        "source": "USDA NASS"
+    }
+]

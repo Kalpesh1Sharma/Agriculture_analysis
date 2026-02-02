@@ -1,0 +1,72 @@
+[
+    {
+        "commodity": "Rice",
+        "weighted_score": 87.9,
+        "break_even": {
+            "price": 622.22,
+            "yield": 8.78,
+            "margin_of_safety_pct": 80.49
+        },
+        "sensitivity_profits": {
+            "pessimistic": 86826.05,
+            "realistic": 115532.45,
+            "optimistic": 144238.85
+        }
+    },
+    {
+        "commodity": "Tomato",
+        "weighted_score": 82.39,
+        "break_even": {
+            "price": 650.0,
+            "yield": 12.06,
+            "margin_of_safety_pct": 87.94
+        },
+        "sensitivity_profits": {
+            "pessimistic": 366293.0,
+            "realistic": 474116.0,
+            "optimistic": 581939.0
+        }
+    },
+    {
+        "commodity": "Onion",
+        "weighted_score": 82.38,
+        "break_even": {
+            "price": 587.5,
+            "yield": 11.3,
+            "margin_of_safety_pct": 85.87
+        },
+        "sensitivity_profits": {
+            "pessimistic": 219140.8,
+            "realistic": 285676.0,
+            "optimistic": 352212.0
+        }
+    },
+    {
+        "commodity": "Wheat",
+        "weighted_score": 80.99,
+        "break_even": {
+            "price": 575.0,
+            "yield": 10.5,
+            "margin_of_safety_pct": 73.74
+        },
+        "sensitivity_profits": {
+            "pessimistic": 47066.0,
+            "realistic": 64582.4,
+            "optimistic": 82098.8
+        }
+    },
+    {
+        "commodity": "Corn",
+        "weighted_score": 64.83,
+        "break_even": {
+            "price": 420.0,
+            "yield": 24.25,
+            "margin_of_safety_pct": 51.5
+        },
+        "sensitivity_profits": {
+            "pessimistic": 13641.5,
+            "realistic": 22302.0,
+            "optimistic": 30962.5
+        }
+    }
+]

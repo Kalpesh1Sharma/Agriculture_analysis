@@ -1,0 +1,42 @@
+[
+    {
+        "commodity": "Corn",
+        "metrics": {
+            "avg_market_price": 866.04,
+            "roi_percentage": 106.2,
+            "annualized_profit": 74001.93
+        }
+    },
+    {
+        "commodity": "Onion",
+        "metrics": {
+            "avg_market_price": 4158.45,
+            "roi_percentage": 607.82,
+            "annualized_profit": 1042718.78
+        }
+    },
+    {
+        "commodity": "Rice",
+        "metrics": {
+            "avg_market_price": 3189.61,
+            "roi_percentage": 412.62,
+            "annualized_profit": 281128.7
+        }
+    },
+    {
+        "commodity": "Tomato",
+        "metrics": {
+            "avg_market_price": 5391.16,
+            "roi_percentage": 729.41,
+            "annualized_profit": 1922804.43
+        }
+    },
+    {
+        "commodity": "Wheat",
+        "metrics": {
+            "avg_market_price": 2189.56,
+            "roi_percentage": 280.79,
+            "annualized_profit": 196437.95
+        }
+    }
+]

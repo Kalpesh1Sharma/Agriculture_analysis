@@ -1,0 +1,47 @@
+[
+    {
+        "commodity": "Corn",
+        "volatility_index": 0.0,
+        "risk_level": "Low",
+        "price_range": {
+            "min": 866.04,
+            "max": 866.04
+        }
+    },
+    {
+        "commodity": "Onion",
+        "volatility_index": 67.48,
+        "risk_level": "High",
+        "price_range": {
+            "min": 1352.26,
+            "max": 6964.65
+        }
+    },
+    {
+        "commodity": "Rice",
+        "volatility_index": 0.0,
+        "risk_level": "Low",
+        "price_range": {
+            "min": 3189.61,
+            "max": 3189.61
+        }
+    },
+    {
+        "commodity": "Tomato",
+        "volatility_index": 67.38,
+        "risk_level": "High",
+        "price_range": {
+            "min": 1758.56,
+            "max": 9023.76
+        }
+    },
+    {
+        "commodity": "Wheat",
+        "volatility_index": 15.19,
+        "risk_level": "Medium",
+        "price_range": {
+            "min": 1856.97,
+            "max": 2522.15
+        }
+    }
+]

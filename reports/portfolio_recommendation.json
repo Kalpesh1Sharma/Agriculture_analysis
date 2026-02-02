@@ -1,0 +1,20 @@
+{
+    "total_hectares": 100,
+    "allocation": [
+        {
+            "crop": "Rice",
+            "hectares": 50,
+            "strategy": "Primary Anchor (Lowest Risk / Highest Score)"
+        },
+        {
+            "crop": "Tomato",
+            "hectares": 30,
+            "strategy": "Stability Support"
+        },
+        {
+            "crop": "Onion",
+            "hectares": 20,
+            "strategy": "High-Yield Hedge"
+        }
+    ]
+}
